@@ -1,0 +1,8 @@
+event,days,uplift_pct,p_value,compared_with
+Promo day,216,23.165614345995422,1.4113634857527014e-38,Days without the event
+Public holiday,39,14.34255772396902,2.0682954270772905e-05,Days without the event
+Ramadan,117,-6.932514663597611,7.014728876443477e-06,Days without the event
+Hari Raya,12,-29.75665067921507,5.4833298745368586e-08,Days without the event
+Light rain (0.5–10 mm),407,-0.13777281588633894,0.8921583018729643,Dry days
+Moderate rain (11–30 mm),261,-10.45338065814857,4.4177411841186885e-18,Dry days
+Heavy rain (31 mm and above),86,-24.3508267706266,1.2006124847500855e-21,Dry days

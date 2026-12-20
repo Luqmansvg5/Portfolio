@@ -1,0 +1,17 @@
+step,rows_affected
+Raw rows loaded,4311
+Outlet names standardised,432
+Dates converted from DD/MM/YYYY,647
+"Revenue strings like 'RM 1,234.50' converted",335
+Promo flags harmonised to 0/1,4311
+Temperatures converted from Fahrenheit,39
+Exact duplicate rows removed,42
+Duplicate date x outlet keys removed,0
+Missing outlet-days re-inserted (to be imputed),21
+Negative revenue (refund keyed as sale) set to missing,6
+Closure days flagged (revenue = 0),7
+Outliers (>3x or <0.25x weekday median) set to missing,12
+Revenue values imputed (incl. closure days),131
+temp_c gaps filled (date mean / interpolation),147
+rain_mm gaps filled (date mean / interpolation),106
+Clean outlet-day rows written,4290

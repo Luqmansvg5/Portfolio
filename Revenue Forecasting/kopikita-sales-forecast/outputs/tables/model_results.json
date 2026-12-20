@@ -1,0 +1,111 @@
+{
+  "chosen_model": "Regression + AR errors",
+  "lowest_mape_model": "Regression + AR errors",
+  "ar_order": 1,
+  "ar_phi": [
+    0.299
+  ],
+  "order_bic": {
+    "AR(1)": -4858.893636553014,
+    "AR(2)": -4851.574474006617,
+    "AR(3)": -4848.095829212171
+  },
+  "backtest": {
+    "Regression + AR errors": {
+      "MAE": 1781.366,
+      "RMSE": 2399.7975,
+      "MAPE_pct": 8.6619,
+      "total_error_pct": -0.7035
+    },
+    "OLS regression": {
+      "MAE": 1789.8228,
+      "RMSE": 2397.3688,
+      "MAPE_pct": 8.6881,
+      "total_error_pct": -0.8218
+    },
+    "Holt-Winters": {
+      "MAE": 1793.7898,
+      "RMSE": 2457.0676,
+      "MAPE_pct": 8.9091,
+      "total_error_pct": 2.78
+    },
+    "Seasonal naive": {
+      "MAE": 3243.6621,
+      "RMSE": 3912.5859,
+      "MAPE_pct": 16.4275,
+      "total_error_pct": 6.1677
+    }
+  },
+  "interval_coverage_pct": 93.33333333333333,
+  "ljungbox_p_ols": 3.0325864944212056e-23,
+  "ljungbox_p_ar": 0.03223761188044667,
+  "ols_r2": 0.9662971729533523,
+  "ols_adj_r2": 0.9658379368543063,
+  "forecast_total_rm": 2021970.1943056677,
+  "forecast_total_lower_rm": 1973516.4509157564,
+  "forecast_total_upper_rm": 2065569.6501187435,
+  "forecast_avg_daily_rm": 22466.335492285198,
+  "monthly": {
+    "Dec 2025": {
+      "forecast_rm": 689229.34,
+      "lower95_rm": 653866.67,
+      "upper95_rm": 716733.25,
+      "same_month_last_year_rm": 649972.29,
+      "yoy_pct": 6.04
+    },
+    "Jan 2026": {
+      "forecast_rm": 703670.25,
+      "lower95_rm": 678349.78,
+      "upper95_rm": 726070.1,
+      "same_month_last_year_rm": 644725.34,
+      "yoy_pct": 9.14
+    },
+    "Feb 2026": {
+      "forecast_rm": 629070.6,
+      "lower95_rm": 608765.31,
+      "upper95_rm": 648086.63,
+      "same_month_last_year_rm": 607026.23,
+      "yoy_pct": 3.63
+    }
+  },
+  "peak_day": "2025-12-27",
+  "peak_day_rm": 34119.39179434051,
+  "peak_day_reasons": [
+    "a Saturday",
+    "in the payday promotion window",
+    "during year-end school holidays"
+  ],
+  "month_notes": {
+    "Dec 2025": {
+      "holidays": [
+        "Christmas"
+      ],
+      "ramadan_days": 0,
+      "weekend_days": 8,
+      "year_end_days": 17
+    },
+    "Jan 2026": {
+      "holidays": [
+        "New Year"
+      ],
+      "ramadan_days": 0,
+      "weekend_days": 9,
+      "year_end_days": 0
+    },
+    "Feb 2026": {
+      "holidays": [
+        "Thaipusam",
+        "CNY"
+      ],
+      "ramadan_days": 10,
+      "weekend_days": 8,
+      "year_end_days": 0
+    }
+  },
+  "ramadan_in_forecast": {
+    "start": "19 Feb 2026",
+    "days_earlier_than_last_year": 11
+  },
+  "backtest_window": "Sep\u2013Nov 2025",
+  "backtest_events": []
+}
