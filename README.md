@@ -1,2 +1,3 @@
-THis is my portfolio repo.
-feel free to download and enjoy
+This is my portfolio rePo.
+feel free to download and enjoy.
+like, comment, suBscribe.
